@@ -1,15 +1,13 @@
-<?php
-$ano = date("Y");
-?>
-
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CONECREW ARCHIVE | Início</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Special+Elite&family=Oswald:wght@400;500;700&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -20,17 +18,17 @@ $ano = date("Y");
 
 <!-- CABEÇALHO -->
 <header class="site-header">
-    <a class="brand" href="index.php">
+    <a class="brand" href="index.html">
         CONE<span>CREW</span>
         <small>ARQUIVO NÃO OFICIAL // VHS_SYSTEM</small>
     </a>
 
     <nav class="main-nav">
-        <a href="index.php" class="active">INÍCIO</a>
-        <a href="conecrew.php#historia">HISTÓRIA</a>
-        <a href="conecrew.php#integrantes">DIRETORIA</a>
-        <a href="conecrew.php#discos">DISCOGRAFIA</a>
-        <a href="conecrew.php#galeria">GALERIA</a>
+        <a href="index.html" class="active">INÍCIO</a>
+        <a href="conecrew.html#historia">HISTÓRIA</a>
+        <a href="conecrew.html#integrantes">DIRETORIA</a>
+        <a href="conecrew.html#discos">DISCOGRAFIA</a>
+        <a href="conecrew.html#galeria">GALERIA</a>
     </nav>
 
     <div class="mini-tv-box">
@@ -58,11 +56,11 @@ $ano = date("Y");
                     Transmitindo direto do Rio de Janeiro. Rap, rua, atitude e um arquivo independente feito para celebrar a história do grupo.
                 </p>
 
-                <div class="hero-actions" style="display: flex; gap: 12px; flex-wrap: wrap;">
-                    <a href="conecrew.php" class="crt-btn" style="background: var(--cyan); color: #000;">
+                <div class="hero-actions">
+                    <a href="conecrew.html" class="crt-btn" style="background: var(--cyan); color: #000; display: inline-block;">
                         ABRIR ARQUIVO COMPLETO ↗
                     </a>
-                    <button id="toggleInterferenceBtn" class="crt-btn" type="button">
+                    <button id="toggleInterferenceBtn" class="crt-btn" type="button" aria-pressed="false">
                         LIGAR INTERFERÊNCIA
                     </button>
                 </div>
@@ -102,7 +100,7 @@ $ano = date("Y");
                                 </div>
 
                                 <!-- Foto da Crew com efeito CRT -->
-                                <img src="https://images.virgula.me/2023/01/dsc07990.jpg" alt="ConeCrewDiretoria" class="crt-crew-photo">
+                                <img src="https://images.virgula.me/2023/01/dsc07990.jpg" data-fallback="img/coneboys.jpg" referrerpolicy="no-referrer" alt="ConeCrewDiretoria" class="crt-crew-photo">
 
                                 <!-- Texto sobreposto na tela -->
                                 <div class="crt-screen-overlay-text">
@@ -166,13 +164,13 @@ $ano = date("Y");
             <article class="member-card">
                 <div class="member-number">FILE_01 // ORIGEM</div>
                 <div class="member-photo">
-                    <img src="https://images.virgula.me/2023/01/dsc07990.jpg" alt="História ConeCrew">
+                    <img src="https://images.virgula.me/2023/01/dsc07990.jpg" data-fallback="img/coneboys.jpg" referrerpolicy="no-referrer" alt="História ConeCrew">
                     <span class="photo-overlay">RIO DE JANEIRO // 2006</span>
                 </div>
                 <div class="member-info">
                     <h3>DA RUA PRO MUNDO.</h3>
                     <p class="home-card-desc">Conheça a caminhada que começou no Rio de Janeiro e ganhou espaço no rap nacional.</p>
-                    <a href="conecrew.php#historia" class="album-open">LER A HISTÓRIA ↗</a>
+                    <a href="conecrew.html#historia" class="album-open">LER A HISTÓRIA ↗</a>
                 </div>
             </article>
 
@@ -189,7 +187,7 @@ $ano = date("Y");
                 <div class="member-info">
                     <h3>DISCOGRAFIA DA DIRETORIA.</h3>
                     <p class="home-card-desc">Dos primeiros projetos underground até os lançamentos mais recentes.</p>
-                    <a href="conecrew.php#discos" class="album-open">EXPLORAR DISCOS ↗</a>
+                    <a href="conecrew.html#discos" class="album-open">EXPLORAR DISCOS ↗</a>
                 </div>
             </article>
 
@@ -197,13 +195,13 @@ $ano = date("Y");
             <article class="member-card">
                 <div class="member-number">FILE_03 // QUEM É QUEM</div>
                 <div class="member-photo">
-                    <img src="https://midias.correiobraziliense.com.br/_midias/jpg/2023/01/26/conecrew_01_foto_sergio_blazer-27328335.jpg" alt="Integrantes ConeCrew">
+                    <img src="https://midias.correiobraziliense.com.br/_midias/jpg/2023/01/26/conecrew_01_foto_sergio_blazer-27328335.jpg" data-fallback="img/coneboys.jpg" referrerpolicy="no-referrer" alt="Integrantes ConeCrew">
                     <span class="photo-overlay">SEIS NOMES // UMA CREW</span>
                 </div>
                 <div class="member-info">
                     <h3>SEIS NOMES. UMA CREW.</h3>
                     <p class="home-card-desc">Conheça os MCs e o produtor que formam a ConeCrewDiretoria.</p>
-                    <a href="conecrew.php#integrantes" class="album-open">CONHECER A CREW ↗</a>
+                    <a href="conecrew.html#integrantes" class="album-open">CONHECER A CREW ↗</a>
                 </div>
             </article>
         </div>
@@ -220,22 +218,12 @@ $ano = date("Y");
 </main>
 
 <footer class="site-footer">
-    <a class="footer-logo" href="index.php">CONECREW®</a>
-    <p>ARQUIVO DE FÃ • NÃO OFICIAL • <?= $ano ?></p>
-    <a href="conecrew.php">ABRIR ARQUIVO ↗</a>
+    <a class="footer-logo" href="index.html">CONECREW®</a>
+    <p>ARQUIVO DE FÃ • NÃO OFICIAL • <span class="current-year">2026</span></p>
+    <a href="conecrew.html">ABRIR ARQUIVO ↗</a>
 </footer>
 
-<script>
-const btnInterference = document.getElementById('toggleInterferenceBtn');
-const homeScreen = document.getElementById('homeCrtScreen');
-
-if (btnInterference && homeScreen) {
-    btnInterference.addEventListener('click', () => {
-        const active = homeScreen.classList.toggle('show-smpte-only');
-        btnInterference.textContent = active ? 'DESLIGAR INTERFERÊNCIA' : 'LIGAR INTERFERÊNCIA';
-    });
-}
-</script>
+<script src="script.js"></script>
 
 </body>
 </html>
