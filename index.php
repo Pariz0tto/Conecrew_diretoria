@@ -1,6 +1,7 @@
 <?php
 $ano = date("Y");
 ?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
